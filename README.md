@@ -31,8 +31,8 @@ ken_os@server:~$ neofetch --config /etc/ken_os/telemetry.conf
 ```diff
 @@ [ SYSTEM_TELEMETRY :: K E N _ O S v7.0 ] @@
 
-   ██╗  ██╗███████╗███╗   ██╗     + HOST      : SVPCET-SECURE-NODE (7th Sem CSE)
-   ██║ ██╔╝██╔════╝████╗  ██║     + KERNEL    : Linux x86_64 // DevSecOps
+   ██╗  ██╗███████╗███╗   ██╗     + HOST      : KEN Secure Node
+   ██║ ██╔╝██╔════╝████╗  ██║     + KERNEL    : Linux x86_64
    █████╔╝ █████╗  ██╔██╗ ██║     + ROLE      : Full-Stack & Security Engineer
    ██╔═██╗ ██╔══╝  ██║╚██╗██║     ! DIRECTIVE : Scalable Web & AI Defense
    ██║  ██╗███████╗██║ ╚████║     ! PROTOCOL  : Zero-Trust Telemetry & Data Pipelines
