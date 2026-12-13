@@ -103,7 +103,7 @@ ken_os@server:~$ ping -c 1 external_networks
 ```
 
 <p>
-  <a href="https://retro-windows-98-web-os-portfolio-ken-cherian.ai.studio/">
+  <a href="https://personal-website-pi-taupe-28.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio_%2F%2F_Website-1a1b26?style=for-the-badge&logo=gnometerminal&logoColor=4af626" alt="Portfolio Website" />
   </a>
   
